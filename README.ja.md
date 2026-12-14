@@ -1,6 +1,6 @@
 <p align="right"><a href="./README.md">English</a> · <strong>日本語</strong></p>
 
-<h1 align="center">Ryosuke Shimizu / 清水 亮介</h1>
+<h1 align="center">Ryosuke Shimizu</h1>
 
 <p align="center">
   <strong>Senior Android Engineer &amp; Mobile Tech Lead</strong><br/>
